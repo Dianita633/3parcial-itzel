@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: comfortaa;
+    background-color: #74A5C8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+
+.contenedor{
+    background-color:#A9D0DB;
+    width: 90%;
+    max-width: 700px;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+}
+
+
+.perfil{
+    width: 150px;
+    height: 150px;
+    background-color: black;
+    border-radius: 50%; /
+}
+
+
+.nombre {
+    font-size: 2rem;
+    color:#2A4654;
+
+    margin: 0;
+    font-weight: normal;
+}
+
+.usurario {
+    font-size: 1.2rem;
+    color: #2A4654; 
+    margin: 5px 0 25px 0;
+}
+
+.iconos{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 10px;
+    margin: 20px;
+
+}
+
+.iconos i{
+    font-size: 28px;
+    color:black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.iconos i:hover{
+    transform: scale(1.2);
+}
+
+
+.imagen {
+    display: flex;
+    gap: 10px; 
+    margin-bottom: 40px;
+}
+
+.cuadro{
+    width: 30px;
+    height: 30px;
+    background-color: #4B7694;
+}
+
+
+.practica {
+    font-size: 1.3rem;
+    color: #2A4654;
+    margin-bottom: 15px;
+}
+
+
+.botones{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; 
+    justify-content: center;
+}
+
+
+.boton-practica {
+    display: inline-block;
+    background-color: #5F97A6 ;
+    color: black; 
+    text-decoration: none; 
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 12px 35px;
+    border-radius: 8px; 
+    transition: background-color 0.4s;
+}
+
+
+.boton-practica:hover {
+    background-color: #5C73AA;
+    transition: 1s;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+    border-radius: 100%;
+}
+
